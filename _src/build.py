@@ -269,7 +269,9 @@ def page_design():
 
 
 def leader(img, name_en, name_ar, role_en, role_ar, alt_en, alt_ar, bio_en, bio_ar):
-    return (f'<div class="lead-card"><img src="/assets/{img}" alt="{t(alt_en, alt_ar)}" width="680" height="850" loading="lazy">'
+    pic = (f'<img src="/assets/{img}" alt="{t(alt_en, alt_ar)}" width="680" height="850" loading="lazy">' if img
+           else f'<div class="lead-ph" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#z"/></svg></div>')
+    return (f'<div class="lead-card">{pic}'
             f'<div class="lead-body"><h3>{t(name_en, name_ar)}</h3><div class="role">{t(role_en, role_ar)}</div>'
             f'<details><summary><span class="more-open">{t("Read more", "اقرأ المزيد")}</span><span class="more-close">{t("Show less", "إخفاء")}</span></summary>'
             f'<p>{t(bio_en, bio_ar)}</p></details></div></div>')
@@ -285,11 +287,17 @@ def page_team():
         "Mohamed Mamoun Mohamed Khider, Executive Operations Manager of Zenith Engineering", "محمد مأمون محمد خضر، المدير التنفيذي للعمليات لزينث الهندسية",
         "Civil engineer (building and construction) with 10+ years of experience leading work teams, supervising sites and managing material supply chains. He builds execution systems that protect efficiency and quality, and previously managed a company importing and delivering pumps and solar energy equipment. Mohamed runs Zenith's operations.",
         "مهندس مدني (بناء وتشييد) بخبرة تزيد على 10 سنوات في قيادة فرق العمل والإشراف الميداني وإدارة سلاسل توريد المواد. يضع أنظمة تنفيذ تضمن الكفاءة والجودة، وسبق له إدارة شركة تعمل في استيراد وتوصيل المضخات ومعدات الطاقة الشمسية. يتولى محمد إدارة عمليات زينث.") + "</div>"
-    core = grid(3, [
-        card(t("Mossab Hassan Ali Mohammed", "مصعب حسن علي محمد"), t("Civil engineer, 7 years. Construction and finishing, team and supply chain management, and damaged building assessment, with NGO site experience.", "مهندس مدني، 7 سنوات خبرة. الإنشاء والتشطيب وإدارة الفرق وسلاسل التوريد وتقييم المباني المتضررة، بخبرة في مواقع المنظمات.")),
-        card(t("Asim Seddig Mohamed Alhassan", "عاصم صديق محمد الحسن"), t("Mechanical engineer, 7 years. Solar systems, plumbing, electrical works and field supervision, with building services modelling.", "مهندس ميكانيكي، 7 سنوات خبرة. الأنظمة الشمسية وأعمال السباكة والكهرباء والإشراف الميداني، ونمذجة خدمات المباني.")),
-        card(t("Yasser Abdelaziz Alkay", "ياسر عبد العزيز الكي"), t("Geological engineer, 9 years. Boreholes, pumps, tanks and water stations, including four years in water programs with an international humanitarian organization.", "مهندس جيولوجي، 9 سنوات خبرة. الآبار والمضخات والخزانات ومحطات المياه، منها أربع سنوات في برامج المياه مع منظمة إنسانية دولية.")),
-    ])
+    core = '<div class="lead-grid">' + leader(
+        None, "Mossab Hassan Ali Mohammed", "مصعب حسن علي محمد", "CIVIL ENGINEER · 7 YEARS", "مهندس مدني · 7 سنوات خبرة", "", "",
+        "Construction and finishing works, team and supply chain management, and damaged building assessment, with experience delivering projects and sites for humanitarian organizations.",
+        "أعمال الإنشاء والتشطيب، وإدارة الفرق وسلاسل التوريد، وتقييم المباني المتضررة، مع خبرة في تنفيذ المشاريع والمواقع لصالح منظمات إنسانية.") + leader(
+        None, "Asim Seddig Mohamed Alhassan", "عاصم صديق محمد الحسن", "MECHANICAL ENGINEER · 7 YEARS", "مهندس ميكانيكي · 7 سنوات خبرة", "", "",
+        "Solar energy, plumbing and electrical works, and field supervision, with specialist experience in building services modelling.",
+        "الطاقة الشمسية وأعمال السباكة والكهرباء والإشراف الميداني، مع تخصص في نمذجة خدمات المباني.") + leader(
+        "yasser-portrait.jpg", "Yasser Abdelaziz Alkay", "ياسر عبد العزيز الكي", "GEOLOGICAL ENGINEER · 9 YEARS", "مهندس جيولوجي · 9 سنوات خبرة",
+        "Yasser Abdelaziz Alkay, Geological Engineer at Zenith Engineering", "ياسر عبد العزيز الكي، مهندس جيولوجي في زينث الهندسية",
+        "Borehole drilling, pump installation, tanks and water stations, including four full years in water programs with an international humanitarian organization.",
+        "حفر الآبار وتركيب المضخات والخزانات ومحطات المياه، منها أربع سنوات كاملة في برامج المياه مع منظمة إنسانية دولية.") + "</div>"
     tech = f'<p class="lead">{t("Skilled technicians with more than ten years in the trade join each project, with specialist subcontractors brought in under Zenith management when the work calls for it.", "ينضم إلى كل مشروع فنيون مهرة بخبرة تتجاوز عشر سنوات في المهنة، مع مقاولين متخصصين من الباطن تحت إدارة زينث عندما يتطلب العمل ذلك.")}</p>'
     return (hero(t("TEAM", "الفريق"), t("Led by engineers who have built it before", "بقيادة مهندسين سبق لهم التنفيذ"), "", page=True, crumbs=crumbs(t("Team", "الفريق")))
             + sec(t("LEADERSHIP", "القيادة"), t("The people accountable for your project", "المسؤولون عن مشروعك"), "", leaders)
