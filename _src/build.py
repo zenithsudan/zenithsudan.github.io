@@ -160,7 +160,7 @@ def page_home():
                    "مقاولات وبنية تحتية للمياه وطاقة شمسية واستشارات هندسية، يقدّمها فريق واحد مسؤول عن النتيجة."),
                  prof + wa_btn)
             + sec(t("WHAT WE DO", "ما نقدّمه"), t("One team for the full scope", "فريق واحد للنطاق كاملاً"),
-                  t("Clients should not have to coordinate separate contractors for building, water, energy and design. Zenith covers all four.",
+                  t("Clients should not have to coordinate separate contractors for building, water, energy and design. Zenith covers all of it.",
                     "لا ينبغي أن يضطر العميل إلى التنسيق بين مقاولين منفصلين للبناء والمياه والطاقة والتصميم. تغطي زينث ذلك كله."),
                   svc_cards())
             + sec(t("WHY ZENITH", "لماذا زينث"), t("The same standard on every site", "المعيار نفسه في كل موقع"), "", values, alt=True)
@@ -284,9 +284,9 @@ def page_team():
         "Civil engineer (building and construction) with 10+ years of experience leading work teams, supervising sites and managing material supply chains. He builds execution systems that protect efficiency and quality, and previously managed a company importing and delivering pumps and solar energy equipment. Mohamed runs Zenith's operations.",
         "مهندس مدني (بناء وتشييد) بخبرة تزيد على 10 سنوات في قيادة فرق العمل والإشراف الميداني وإدارة سلاسل توريد المواد. يضع أنظمة تنفيذ تضمن الكفاءة والجودة، وسبق له إدارة شركة تعمل في استيراد وتوصيل المضخات ومعدات الطاقة الشمسية. يتولى محمد إدارة عمليات زينث.") + "</div>"
     core = grid(3, [
-        card(t("Mossab Hassan Ali Mohammed", "مصعب حسن علي محمد"), t("Civil engineer. Construction, finishing and supply chain, with NGO site experience.", "مهندس مدني. الإنشاء والتشطيب وسلاسل التوريد، بخبرة في مواقع المنظمات.")),
-        card(t("Asim Seddig Mohamed Alhassan", "عاصم صديق محمد الحسن"), t("Mechanical engineer. Solar systems, plumbing and electrical works.", "مهندس ميكانيكي. الأنظمة الشمسية وأعمال السباكة والكهرباء.")),
-        card(t("Yasser Abdeaziz Alkay", "ياسر عبد العزيز الكي"), t("Geological engineer. Boreholes, pumps, tanks and water stations.", "مهندس جيولوجي. الآبار والمضخات والخزانات ومحطات المياه.")),
+        card(t("Mossab Hassan Ali Mohammed", "مصعب حسن علي محمد"), t("Civil engineer, 7 years. Construction and finishing, team and supply chain management, and damaged building assessment, with NGO site experience.", "مهندس مدني، 7 سنوات خبرة. الإنشاء والتشطيب وإدارة الفرق وسلاسل التوريد وتقييم المباني المتضررة، بخبرة في مواقع المنظمات.")),
+        card(t("Asim Seddig Mohamed Alhassan", "عاصم صديق محمد الحسن"), t("Mechanical engineer, 7 years. Solar systems, plumbing, electrical works and field supervision, with building services modelling.", "مهندس ميكانيكي، 7 سنوات خبرة. الأنظمة الشمسية وأعمال السباكة والكهرباء والإشراف الميداني، ونمذجة خدمات المباني.")),
+        card(t("Yasser Abdelaziz Alkay", "ياسر عبد العزيز الكي"), t("Geological engineer, 9 years. Boreholes, pumps, tanks and water stations, including four years in water programs with an international humanitarian organization.", "مهندس جيولوجي، 9 سنوات خبرة. الآبار والمضخات والخزانات ومحطات المياه، منها أربع سنوات في برامج المياه مع منظمة إنسانية دولية.")),
     ])
     tech = f'<p class="lead">{t("Skilled technicians with more than ten years in the trade join each project, with specialist subcontractors brought in under Zenith management when the work calls for it.", "ينضم إلى كل مشروع فنيون مهرة بخبرة تتجاوز عشر سنوات في المهنة، مع مقاولين متخصصين من الباطن تحت إدارة زينث عندما يتطلب العمل ذلك.")}</p>'
     return (hero(t("TEAM", "الفريق"), t("Led by engineers who have built it before", "بقيادة مهندسين سبق لهم التنفيذ"), "", page=True, crumbs=crumbs(t("Team", "الفريق")))
@@ -318,9 +318,12 @@ def page_capabilities():
     tbl = (f'<table class="tbl"><thead><tr><th>{t("TOOL", "الأداة")}</th><th>{t("USED FOR", "الاستخدام")}</th></tr></thead><tbody>'
            + "".join(f'<tr><td><b dir="ltr">{a}</b></td><td>{b}</td></tr>' for a, b in rows) + "</tbody></table>")
     equip = grid(3, [
+        card(t("3 welding machines", "3 ماكينات لحام"), t("Different capacities, from light fabrication to heavier steel work.", "بقدرات مختلفة، من التصنيع الخفيف إلى أعمال الحديد الأثقل.")),
+        card(t("2 pickup trucks", "2 سيارة بيك أب"), t("1-tonne and 1.5-tonne payloads for moving materials to site.", "حمولة 1 طن و1.5 طن لنقل المواد إلى الموقع.")),
+        card(t("2 portable generators", "2 مولد متنقل"), t("Fuel-powered, for tools and works at sites without mains power.", "تعمل بالوقود، للأدوات والأعمال في المواقع بلا كهرباء عامة.")),
+        card(t("Site equipment", "معدات الموقع"), t("Rebar cutting and concreting equipment.", "معدات قطع حديد التسليح وصب الخرسانة.")),
         card(t("Design workstations", "محطات التصميم"), t("High-specification computers for BIM and engineering software.", "حواسيب عالية المواصفات لبرمجيات BIM والبرمجيات الهندسية.")),
-        card(t("Site equipment", "معدات الموقع"), t("Welding machines, rebar cutting and concreting equipment.", "ماكينات لحام وقطع حديد التسليح ومعدات صب الخرسانة.")),
-        card(t("Transport", "النقل"), t("Our own vehicle for hauling materials, with other equipment rented per project.", "مركبتنا الخاصة لنقل المواد، مع استئجار المعدات الأخرى بحسب المشروع.")),
+        card(t("Provided per project", "حسب المشروع"), t("Heavy plant, drilling rigs and additional transport, through vetted rental providers and specialist contractors under our management.", "المعدات الثقيلة وأجهزة الحفر والنقل الإضافي، عبر مؤجرين معتمدين ومقاولين متخصصين تحت إدارتنا.")),
     ])
     return (hero(t("CAPABILITIES", "القدرات"), t("Modern tools, equipped teams", "أدوات حديثة، وفرق مجهزة"), "", page=True, crumbs=crumbs(t("Capabilities", "القدرات")))
             + sec(t("SOFTWARE", "البرمجيات"), t("Designed digitally before it is built", "تُصمَّم رقمياً قبل أن تُبنى"),
