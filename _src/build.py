@@ -269,8 +269,10 @@ def page_design():
 
 
 def leader(img, name_en, name_ar, role_en, role_ar, alt_en, alt_ar, bio_en, bio_ar):
-    return (f'<div class="lead-card"><img src="/assets/{img}" alt="{t(alt_en, alt_ar)}" width="130" height="130" loading="lazy">'
-            f'<div><h3>{t(name_en, name_ar)}</h3><div class="role">{t(role_en, role_ar)}</div><p>{t(bio_en, bio_ar)}</p></div></div>')
+    return (f'<div class="lead-card"><img src="/assets/{img}" alt="{t(alt_en, alt_ar)}" width="360" height="360" loading="lazy">'
+            f'<div class="lead-body"><h3>{t(name_en, name_ar)}</h3><div class="role">{t(role_en, role_ar)}</div>'
+            f'<details><summary><span class="more-open">{t("Read more", "اقرأ المزيد")}</span><span class="more-close">{t("Show less", "إخفاء")}</span></summary>'
+            f'<p>{t(bio_en, bio_ar)}</p></details></div></div>')
 
 
 def page_team():
