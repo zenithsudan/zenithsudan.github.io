@@ -291,9 +291,10 @@ def page_team():
         None, "Mossab Hassan Ali Mohammed", "مصعب حسن علي محمد", "CIVIL ENGINEER · 7 YEARS", "مهندس مدني · 7 سنوات خبرة", "", "",
         "Construction and finishing works, team and supply chain management, and damaged building assessment, with experience delivering projects and sites for humanitarian organizations.",
         "أعمال الإنشاء والتشطيب، وإدارة الفرق وسلاسل التوريد، وتقييم المباني المتضررة، مع خبرة في تنفيذ المشاريع والمواقع لصالح منظمات إنسانية.") + leader(
-        None, "Asim Seddig Mohamed Alhassan", "عاصم صديق محمد الحسن", "MECHANICAL ENGINEER · 7 YEARS", "مهندس ميكانيكي · 7 سنوات خبرة", "", "",
-        "Solar energy, plumbing and electrical works, and field supervision, with specialist experience in building services modelling.",
-        "الطاقة الشمسية وأعمال السباكة والكهرباء والإشراف الميداني، مع تخصص في نمذجة خدمات المباني.") + leader(
+        "asim-portrait.jpg", "Asim Seddig Mohamed Alhassan", "عاصم صديق محمد الحسن", "MECHANICAL &amp; MEP ENGINEER · 7 YEARS", "مهندس ميكانيكي · 7 سنوات خبرة",
+        "Asim Seddig Mohamed Alhassan, Mechanical and MEP Engineer at Zenith Engineering", "عاصم صديق محمد الحسن، مهندس ميكانيكي وأنظمة MEP في زينث الهندسية",
+        "Mechanical and MEP engineer specialising in water supply systems, pumps and mechanical installations, with site inspections, contractor management and quality control. Trains technicians in pump maintenance and safety, and brings WASH field experience with a humanitarian organization. Uses AutoCAD and Revit MEP.",
+        "مهندس ميكانيكي وأنظمة MEP متخصص في أنظمة إمداد المياه والمضخات والتركيبات الميكانيكية، مع التفتيش الفني وإدارة المقاولين ومراقبة الجودة. يدرّب الفنيين على صيانة المضخات والسلامة، ولديه خبرة ميدانية في برامج المياه والإصحاح مع منظمة إنسانية. يستخدم AutoCAD وRevit MEP.") + leader(
         "ibrahim-portrait.jpg", "Ibrahim Abubaker Ibrahim Amin", "إبراهيم أبوبكر إبراهيم أمين", "SOLAR ENGINEER · 6+ YEARS", "مهندس طاقة شمسية · 6+ سنوات خبرة",
         "Ibrahim Abubaker Ibrahim Amin, Solar Engineer at Zenith Engineering", "إبراهيم أبوبكر إبراهيم أمين، مهندس الطاقة الشمسية في زينث الهندسية",
         "Electrical engineer (power and machines) leading Zenith's solar PV design, installation and commissioning, including solar water pumping for water yards with variable frequency drives. Previously head of the engineering sector at Elfashir Dialysis Center, where he secured solar power for life-saving medical equipment. Registered with the Sudan Engineering Council.",
