@@ -288,7 +288,7 @@ def page_team():
         "Civil engineer (building and construction) with 10+ years of experience leading work teams, supervising sites and managing material supply chains. He builds execution systems that protect efficiency and quality, and previously managed a company importing and delivering pumps and solar energy equipment. Mohamed runs Zenith's operations.",
         "مهندس مدني (بناء وتشييد) بخبرة تزيد على 10 سنوات في قيادة فرق العمل والإشراف الميداني وإدارة سلاسل توريد المواد. يضع أنظمة تنفيذ تضمن الكفاءة والجودة، وسبق له إدارة شركة تعمل في استيراد وتوصيل المضخات ومعدات الطاقة الشمسية. يتولى محمد إدارة عمليات زينث.") + "</div>"
     core = '<div class="lead-grid four">' + leader(
-        None, "Mossab Hassan Ali Mohammed", "مصعب حسن علي محمد", "CIVIL ENGINEER · 7 YEARS", "مهندس مدني · 7 سنوات خبرة", "", "",
+        "mossab-portrait.jpg", "Mossab Hassan Ali Mohammed", "مصعب حسن علي محمد", "CIVIL ENGINEER · 7 YEARS", "مهندس مدني · 7 سنوات خبرة", "Mossab Hassan Ali Mohammed, Civil Engineer at Zenith Engineering", "مصعب حسن علي محمد، مهندس مدني في زينث الهندسية",
         "Construction and finishing works, team and supply chain management, and damaged building assessment, with experience delivering projects and sites for humanitarian organizations.",
         "أعمال الإنشاء والتشطيب، وإدارة الفرق وسلاسل التوريد، وتقييم المباني المتضررة، مع خبرة في تنفيذ المشاريع والمواقع لصالح منظمات إنسانية.") + leader(
         "asim-portrait.jpg", "Asim Seddig Mohamed Alhassan", "عاصم صديق محمد الحسن", "MECHANICAL ENGINEER · 7 YEARS", "مهندس ميكانيكي · 7 سنوات خبرة",
