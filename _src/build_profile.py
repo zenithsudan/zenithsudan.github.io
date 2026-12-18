@@ -36,7 +36,7 @@ h2{font-size:14pt;color:var(--navy);margin:7mm 0 3mm}
 h3{font-size:11.2pt;color:var(--navy);margin-bottom:1mm}
 p{color:#33414f;margin-bottom:2.2mm}
 .lead{font-size:11pt;margin-bottom:6mm}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:3.5mm}
 .box{border-top:3px solid var(--navy);background:var(--light);padding:5mm 5mm}
 .box.a{border-top-color:var(--amber)}
 .box p,.box li{font-size:9.8pt;margin-bottom:1.2mm}
@@ -183,9 +183,10 @@ def p_team():
              + person("mohamed-portrait.jpg", t("Mohamed Mamoun Mohamed Khider", "محمد مأمون محمد خضر"), t("EXECUTIVE OPERATIONS MANAGER", "المدير التنفيذي للعمليات"),
                       t("Civil engineer (building and construction) with 10+ years of experience leading work teams, supervising sites and managing material supply chains. He builds execution systems that protect efficiency and quality, and previously managed a company importing and delivering pumps and solar energy equipment. He runs Zenith's operations.",
                         "مهندس مدني (بناء وتشييد) بخبرة تزيد على 10 سنوات في قيادة فرق العمل والإشراف الميداني وإدارة سلاسل توريد المواد. يضع أنظمة تنفيذ تضمن الكفاءة والجودة، وسبق له إدارة شركة تعمل في استيراد وتوصيل المضخات ومعدات الطاقة الشمسية. يتولى إدارة عمليات زينث."))
-             + '</div><h2>' + t("Technical core", "النواة الفنية") + '</h2><div class="g3 core">'
+             + '</div><h2>' + t("Technical core", "النواة الفنية") + '</h2><div class="g4 core">'
              + box(t("Mossab Hassan Ali Mohammed", "مصعب حسن علي محمد"), t("Civil engineer. 7 years in construction and finishing works, team management, supply chain management and damaged building assessment. Experience delivering projects and sites for humanitarian organizations.", "مهندس مدني. 7 سنوات في أعمال الإنشاء والتشطيب وإدارة الفرق وإدارة سلاسل التوريد وتقييم المباني المتضررة. خبرة في تنفيذ المشاريع والمواقع لصالح منظمات إنسانية."), amber=True)
              + box(t("Asim Seddig Mohamed Alhassan", "عاصم صديق محمد الحسن"), t("Mechanical engineer. Specialist in building services modelling, with 7 years in solar energy, plumbing and electrical works, and in field supervision.", "مهندس ميكانيكي. متخصص في نمذجة خدمات المباني، بخبرة 7 سنوات في الطاقة الشمسية وأعمال السباكة والكهرباء والإشراف الميداني."), amber=True)
+             + box(t("Ibrahim Abubaker Ibrahim Amin", "إبراهيم أبوبكر إبراهيم أمين"), t("Electrical engineer (power and machines). 6+ years, with solar PV work since 2019: system design, installation and commissioning, and solar water pumping with VFDs. Registered with the Sudan Engineering Council.", "مهندس كهربائي (قوى وآلات). أكثر من 6 سنوات، يعمل في الطاقة الشمسية منذ 2019: تصميم الأنظمة وتركيبها وتشغيلها، والضخ الشمسي مع محولات التردد. مسجّل في مجلس تنظيم مهنة الهندسة السوداني."), amber=True)
              + box(t("Yasser Abdelaziz Alkay", "ياسر عبد العزيز الكي"), t("Geological engineer. 9 years in borehole drilling, pump installation, tanks and water stations. Four full years in water programs with an international humanitarian organization.", "مهندس جيولوجي. 9 سنوات في حفر الآبار وتركيب المضخات والخزانات ومحطات المياه، منها أربع سنوات كاملة في برامج المياه مع منظمة إنسانية دولية."), amber=True)
              + '</div><h2>' + t("How we deliver", "كيف ننفذ") + '</h2><div class="g2">'
              + box(t("Skilled technicians", "فنيون مهرة"), t("Technicians with 10+ years of experience in masonry, steel, carpentry and finishing.", "فنيون بخبرة تزيد على 10 سنوات في البناء والحديد والنجارة والتشطيب."))

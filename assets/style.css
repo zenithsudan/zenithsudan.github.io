@@ -80,6 +80,7 @@ section:not(.alt) .note{background:var(--light)}
 .lead-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,330px));gap:28px;margin-top:36px;align-items:start}
 .lead-card{background:#fff;border-top:4px solid var(--amber);display:flex;flex-direction:column}
 .lead-card img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.lead-grid.four{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
 .lead-ph{aspect-ratio:4/5;background:#e3e8ee;display:flex;align-items:center;justify-content:center;color:var(--navy)}
 .lead-ph svg{width:30%;height:auto;aspect-ratio:1/1;opacity:.35}
 .lead-body{padding:22px 24px 20px}

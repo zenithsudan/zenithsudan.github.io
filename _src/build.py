@@ -287,13 +287,17 @@ def page_team():
         "Mohamed Mamoun Mohamed Khider, Executive Operations Manager of Zenith Engineering", "محمد مأمون محمد خضر، المدير التنفيذي للعمليات لزينث الهندسية",
         "Civil engineer (building and construction) with 10+ years of experience leading work teams, supervising sites and managing material supply chains. He builds execution systems that protect efficiency and quality, and previously managed a company importing and delivering pumps and solar energy equipment. Mohamed runs Zenith's operations.",
         "مهندس مدني (بناء وتشييد) بخبرة تزيد على 10 سنوات في قيادة فرق العمل والإشراف الميداني وإدارة سلاسل توريد المواد. يضع أنظمة تنفيذ تضمن الكفاءة والجودة، وسبق له إدارة شركة تعمل في استيراد وتوصيل المضخات ومعدات الطاقة الشمسية. يتولى محمد إدارة عمليات زينث.") + "</div>"
-    core = '<div class="lead-grid">' + leader(
+    core = '<div class="lead-grid four">' + leader(
         None, "Mossab Hassan Ali Mohammed", "مصعب حسن علي محمد", "CIVIL ENGINEER · 7 YEARS", "مهندس مدني · 7 سنوات خبرة", "", "",
         "Construction and finishing works, team and supply chain management, and damaged building assessment, with experience delivering projects and sites for humanitarian organizations.",
         "أعمال الإنشاء والتشطيب، وإدارة الفرق وسلاسل التوريد، وتقييم المباني المتضررة، مع خبرة في تنفيذ المشاريع والمواقع لصالح منظمات إنسانية.") + leader(
         None, "Asim Seddig Mohamed Alhassan", "عاصم صديق محمد الحسن", "MECHANICAL ENGINEER · 7 YEARS", "مهندس ميكانيكي · 7 سنوات خبرة", "", "",
         "Solar energy, plumbing and electrical works, and field supervision, with specialist experience in building services modelling.",
         "الطاقة الشمسية وأعمال السباكة والكهرباء والإشراف الميداني، مع تخصص في نمذجة خدمات المباني.") + leader(
+        "ibrahim-portrait.jpg", "Ibrahim Abubaker Ibrahim Amin", "إبراهيم أبوبكر إبراهيم أمين", "SOLAR ENGINEER · 6+ YEARS", "مهندس طاقة شمسية · 6+ سنوات خبرة",
+        "Ibrahim Abubaker Ibrahim Amin, Solar Engineer at Zenith Engineering", "إبراهيم أبوبكر إبراهيم أمين، مهندس الطاقة الشمسية في زينث الهندسية",
+        "Electrical engineer (power and machines) leading Zenith's solar PV design, installation and commissioning, including solar water pumping for water yards with variable frequency drives. Previously head of the engineering sector at Elfashir Dialysis Center, where he secured solar power for life-saving medical equipment. Registered with the Sudan Engineering Council.",
+        "مهندس كهربائي (قوى وآلات) يتولى في زينث تصميم أنظمة الطاقة الشمسية وتركيبها وتشغيلها، بما فيها الضخ الشمسي لمحطات المياه مع محولات التردد (VFD). شغل سابقاً منصب رئيس القطاع الهندسي في مركز الفاشر لغسيل الكلى، حيث أمّن الطاقة الشمسية للأجهزة الطبية المنقذة للحياة. مسجّل في مجلس تنظيم مهنة الهندسة السوداني.") + leader(
         "yasser-portrait.jpg", "Yasser Abdelaziz Alkay", "ياسر عبد العزيز الكي", "GEOLOGICAL ENGINEER · 9 YEARS", "مهندس جيولوجي · 9 سنوات خبرة",
         "Yasser Abdelaziz Alkay, Geological Engineer at Zenith Engineering", "ياسر عبد العزيز الكي، مهندس جيولوجي في زينث الهندسية",
         "Borehole drilling, pump installation, tanks and water stations, including four full years in water programs with an international humanitarian organization.",
