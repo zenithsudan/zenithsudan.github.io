@@ -269,7 +269,7 @@ def page_design():
 
 
 def leader(img, name_en, name_ar, role_en, role_ar, alt_en, alt_ar, bio_en, bio_ar):
-    return (f'<div class="lead-card"><img src="/assets/{img}" alt="{t(alt_en, alt_ar)}" width="360" height="360" loading="lazy">'
+    return (f'<div class="lead-card"><img src="/assets/{img}" alt="{t(alt_en, alt_ar)}" width="680" height="850" loading="lazy">'
             f'<div class="lead-body"><h3>{t(name_en, name_ar)}</h3><div class="role">{t(role_en, role_ar)}</div>'
             f'<details><summary><span class="more-open">{t("Read more", "اقرأ المزيد")}</span><span class="more-close">{t("Show less", "إخفاء")}</span></summary>'
             f'<p>{t(bio_en, bio_ar)}</p></details></div></div>')
@@ -277,11 +277,11 @@ def leader(img, name_en, name_ar, role_en, role_ar, alt_en, alt_ar, bio_en, bio_
 
 def page_team():
     leaders = '<div class="lead-grid">' + leader(
-        "albraa.jpg", "Albraa Ibrahim Khamis Mohamed", "البراء إبراهيم خميس محمد", "FOUNDER &amp; GENERAL MANAGER", "المؤسس والمدير العام",
+        "albraa-portrait.jpg", "Albraa Ibrahim Khamis Mohamed", "البراء إبراهيم خميس محمد", "FOUNDER &amp; GENERAL MANAGER", "المؤسس والمدير العام",
         "Albraa Ibrahim Khamis Mohamed, Founder and General Manager of Zenith Engineering", "البراء إبراهيم خميس محمد، المؤسس والمدير العام لزينث الهندسية",
         "Civil engineer experienced in managing construction and infrastructure projects in complex field conditions, from planning and design through to handover. Albraa founded Zenith to give clients one accountable company and one consistent standard of delivery, instead of coordinating separate contractors for each need. He leads Zenith's strategy, its administrative and technical standards, and its relationships with clients, across contracting, solar energy and engineering consultancy, with quality and integrity at the centre of how the company works.",
         "مهندس مدني ذو خبرة في إدارة مشاريع الإنشاءات والبنية التحتية في ظروف ميدانية معقدة، من التخطيط والتصميم حتى التسليم. أسس البراء زينث ليمنح العملاء شركة واحدة مسؤولة ومعيارًا واحدًا في التنفيذ، بدلًا من التنسيق بين مقاولين منفصلين لكل احتياج. ويقود استراتيجية زينث ومعاييرها الإدارية والفنية وعلاقاتها مع العملاء، في المقاولات والطاقة الشمسية والاستشارات الهندسية، وتقوم طريقة عمل الشركة على الجودة والنزاهة.") + leader(
-        "mohamed.jpg", "Mohamed Mamoun Mohamed Khider", "محمد مأمون محمد خضر", "EXECUTIVE OPERATIONS MANAGER", "المدير التنفيذي للعمليات",
+        "mohamed-portrait.jpg", "Mohamed Mamoun Mohamed Khider", "محمد مأمون محمد خضر", "EXECUTIVE OPERATIONS MANAGER", "المدير التنفيذي للعمليات",
         "Mohamed Mamoun Mohamed Khider, Executive Operations Manager of Zenith Engineering", "محمد مأمون محمد خضر، المدير التنفيذي للعمليات لزينث الهندسية",
         "Civil engineer (building and construction) with 10+ years of experience leading work teams, supervising sites and managing material supply chains. He builds execution systems that protect efficiency and quality, and previously managed a company importing and delivering pumps and solar energy equipment. Mohamed runs Zenith's operations.",
         "مهندس مدني (بناء وتشييد) بخبرة تزيد على 10 سنوات في قيادة فرق العمل والإشراف الميداني وإدارة سلاسل توريد المواد. يضع أنظمة تنفيذ تضمن الكفاءة والجودة، وسبق له إدارة شركة تعمل في استيراد وتوصيل المضخات ومعدات الطاقة الشمسية. يتولى محمد إدارة عمليات زينث.") + "</div>"

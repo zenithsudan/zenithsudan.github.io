@@ -79,7 +79,7 @@ section:not(.alt) .note{background:var(--light)}
 /* leaders */
 .lead-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,340px));gap:28px;margin-top:36px;align-items:start}
 .lead-card{background:#fff;border-top:4px solid var(--amber);display:flex;flex-direction:column}
-.lead-card img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.lead-card img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top}
 .lead-body{padding:22px 24px 20px}
 .lead-card h3{color:var(--navy);font-size:21px;margin-bottom:4px}
 .lead-card details{margin-top:4px}
