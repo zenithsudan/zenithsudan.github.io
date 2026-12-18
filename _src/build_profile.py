@@ -59,7 +59,7 @@ html[dir=rtl] .cover:before{right:auto;left:-60mm;transform:scaleX(-1)}
 .cover .s{font-size:8pt;letter-spacing:.22em;color:var(--amber);margin-top:9mm;position:relative}
 .cover .b{position:absolute;bottom:14mm;left:22mm;right:22mm;display:flex;justify-content:space-between;font-size:8.5pt;color:#9fb0c0}
 .person{display:flex;gap:4mm;background:var(--light);padding:4mm;border-top:3px solid var(--amber)}
-.person img{width:24mm;height:24mm;object-fit:cover;flex:none}
+.person img{width:26mm;height:32.5mm;object-fit:cover;object-position:top;flex:none}
 .person h3{font-size:11.2pt}.role{font-size:7pt;letter-spacing:.2em;color:var(--steel);font-weight:700;margin:.5mm 0 1.5mm}
 .person p{font-size:8.6pt;margin:0;line-height:1.5}
 .core .box p{font-size:8.6pt}.core .box{padding:4mm}
@@ -177,10 +177,10 @@ def person(img, name, role, bio):
 
 def p_team():
     inner = ('<div class="g2">'
-             + person("albraa.jpg", t("Albraa Ibrahim Khamis Mohamed", "البراء إبراهيم خميس محمد"), t("FOUNDER &amp; GENERAL MANAGER", "المؤسس والمدير العام"),
+             + person("albraa-portrait.jpg", t("Albraa Ibrahim Khamis Mohamed", "البراء إبراهيم خميس محمد"), t("FOUNDER &amp; GENERAL MANAGER", "المؤسس والمدير العام"),
                       t("Civil engineer experienced in managing construction and infrastructure projects in complex field conditions, from planning and design through to handover. He founded Zenith to give clients one accountable company and one consistent standard of delivery, and leads its strategy, administrative and technical standards, and client relationships.",
                         "مهندس مدني ذو خبرة في إدارة مشاريع الإنشاءات والبنية التحتية في ظروف ميدانية معقدة، من التخطيط والتصميم حتى التسليم. أسس زينث ليمنح العملاء شركة واحدة مسؤولة ومعيارًا واحدًا في التنفيذ، ويقود استراتيجيتها ومعاييرها الإدارية والفنية وعلاقاتها مع العملاء."))
-             + person("mohamed.jpg", t("Mohamed Mamoun Mohamed Khider", "محمد مأمون محمد خضر"), t("EXECUTIVE OPERATIONS MANAGER", "المدير التنفيذي للعمليات"),
+             + person("mohamed-portrait.jpg", t("Mohamed Mamoun Mohamed Khider", "محمد مأمون محمد خضر"), t("EXECUTIVE OPERATIONS MANAGER", "المدير التنفيذي للعمليات"),
                       t("Civil engineer (building and construction) with 10+ years of experience leading work teams, supervising sites and managing material supply chains. He builds execution systems that protect efficiency and quality, and previously managed a company importing and delivering pumps and solar energy equipment. He runs Zenith's operations.",
                         "مهندس مدني (بناء وتشييد) بخبرة تزيد على 10 سنوات في قيادة فرق العمل والإشراف الميداني وإدارة سلاسل توريد المواد. يضع أنظمة تنفيذ تضمن الكفاءة والجودة، وسبق له إدارة شركة تعمل في استيراد وتوصيل المضخات ومعدات الطاقة الشمسية. يتولى إدارة عمليات زينث."))
              + '</div><h2>' + t("Technical core", "النواة الفنية") + '</h2><div class="g3 core">'
