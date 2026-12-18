@@ -182,7 +182,7 @@ def page_about():
     facts = grid(3, [
         card(t("Base", "المقر"), t("Kassala, Sudan", "كسلا، السودان")),
         card(t("Coverage", "التغطية"), t("Projects across Sudan", "مشاريع في كل أنحاء السودان")),
-        card(t("Clients", "العملاء"), t("UN agencies, international and local NGOs, and private clients", "وكالات الأمم المتحدة والمنظمات الدولية والمحلية والعملاء من القطاع الخاص")),
+        card(t("Team experience", "خبرة الفريق"), t("Our engineers have delivered projects for UN agencies, international and local NGOs, and private clients", "نفّذ مهندسونا مشاريع لوكالات الأمم المتحدة والمنظمات الدولية والمحلية وعملاء من القطاع الخاص")),
     ])
     return (hero(t("ABOUT US", "من نحن"), t("Why Zenith exists", "لماذا وُجدت زينث"), "", page=True, crumbs=crumbs(t("About", "من نحن")))
             + sec(t("OUR STORY", "قصتنا"), t("One accountable engineering team", "فريق هندسي واحد مسؤول"), "", prose + facts)
